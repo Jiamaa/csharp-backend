@@ -119,3 +119,4 @@
 /Users/macbookpro/Desktop/Playground/csharp-backend/obj/Debug/net10.0/csharp-backend.pdb
 /Users/macbookpro/Desktop/Playground/csharp-backend/obj/Debug/net10.0/csharp-backend.genruntimeconfig.cache
 /Users/macbookpro/Desktop/Playground/csharp-backend/obj/Debug/net10.0/ref/csharp-backend.dll
+/Users/macbookpro/Desktop/Playground/csharp-backend/obj/Debug/net10.0/csharp-backend.sourcelink.json
